@@ -3,54 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Calculator</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- Navbar -->
-<nav>
-    <h2>MyPortfolio</h2>
-    <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-</nav>
+<div class="calculator">
+    <input type="text" id="display" disabled>
 
-<!-- Hero Section -->
-<section class="hero">
-    <h1>Hello, I'm Rubab 👋</h1>
-    <p>BS Engineering Student | Web Developer</p>
-</section>
+    <div class="buttons">
+        <button onclick="clearDisplay()">C</button>
+        <button onclick="deleteLast()">DEL</button>
+        <button onclick="appendValue('/')">÷</button>
 
-<!-- About -->
-<section id="about">
-    <h2>About Me</h2>
-    <p>I am a student passionate about web development and software engineering.</p>
-</section>
+        <button onclick="appendValue('7')">7</button>
+        <button onclick="appendValue('8')">8</button>
+        <button onclick="appendValue('9')">9</button>
+        <button onclick="appendValue('*')">×</button>
 
-<!-- Projects -->
-<section id="projects">
-    <h2>Projects</h2>
+        <button onclick="appendValue('4')">4</button>
+        <button onclick="appendValue('5')">5</button>
+        <button onclick="appendValue('6')">6</button>
+        <button onclick="appendValue('-')">−</button>
 
-    <div class="project-card">
-        <h3>Portfolio Website</h3>
-        <p>Personal portfolio built using HTML & CSS.</p>
+        <button onclick="appendValue('1')">1</button>
+        <button onclick="appendValue('2')">2</button>
+        <button onclick="appendValue('3')">3</button>
+        <button onclick="appendValue('+')">+</button>
+
+        <button onclick="appendValue('0')" class="zero">0</button>
+        <button onclick="appendValue('.')">.</button>
+        <button onclick="calculate()" class="equal">=</button>
     </div>
-
-    <div class="project-card">
-        <h3>Calculator App</h3>
-        <p>Simple calculator using JavaScript.</p>
-    </div>
-
-</section>
-
-<!-- Contact -->
-<section id="contact">
-    <h2>Contact</h2>
-    <p>Email: ru456@email.com</p>
-</section>
+</div>
 
 <script src="script.js"></script>
 </body>

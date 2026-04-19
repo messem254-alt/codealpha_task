@@ -1,156 +1,76 @@
-/* Google Font */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
 }
 
 body {
-    font-family: 'Poppins', sans-serif;
-    scroll-behavior: smooth;
-    background: #f5f7fa;
-    color: #333;
-}
-
-/* Navbar */
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px 60px;
-    background: white;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-}
-
-nav h2 {
-    color: #4fc7fe;
-}
-
-nav ul {
-    display: flex;
-    list-style: none;
-}
-
-nav ul li {
-    margin-left: 30px;
-}
-
-nav ul li a {
-    text-decoration: none;
-    color: #333;
-    font-weight: 500;
-    transition: 0.3s;
-}
-
-nav ul li a:hover {
-    color: #fe4fc9;
-}
-
-/* Hero Section */
-.hero {
     height: 100vh;
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(135deg, #fe4fbb, #00f2fe);
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Calculator Box */
+.calculator {
+    background: #1e1e2f;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    width: 300px;
+}
+
+/* Display */
+#display {
+    width: 100%;
+    height: 60px;
+    border: none;
+    outline: none;
+    margin-bottom: 15px;
+    text-align: right;
+    font-size: 1.8rem;
+    padding: 10px;
+    border-radius: 10px;
+    background: #2c2c3e;
     color: white;
-    text-align: center;
 }
 
-.hero h1 {
-    font-size: 3rem;
-    margin-bottom: 10px;
-}
-
-.hero p {
-    font-size: 1.2rem;
-    opacity: 0.9;
-}
-
-/* Sections */
-section {
-    padding: 80px 60px;
-}
-
-section h2 {
-    font-size: 2rem;
-    margin-bottom: 20px;
-    position: relative;
-}
-
-/* Underline effect */
-section h2::after {
-    content: "";
-    width: 60px;
-    height: 4px;
-    background: #fe4fd2;
-    position: absolute;
-    bottom: -10px;
-    left: 0;
-}
-
-/* Projects Grid */
-#projects {
+/* Buttons Grid */
+.buttons {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 25px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
 }
 
-/* Project Card */
-.project-card {
-    background: white;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-    transition: all 0.3s ease;
-    opacity: 0;
-    transform: translateY(30px);
-}
-
-/* Hover Effect */
-.project-card:hover {
-    transform: translateY(-10px) scale(1.02);
-    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
-}
-
-/* Contact */
-#contact p {
-    font-size: 1.1rem;
-}
-
-/* Buttons (optional) */
-.btn {
-    display: inline-block;
-    margin-top: 15px;
-    padding: 10px 20px;
-    background: #4facfe;
+/* Buttons */
+button {
+    padding: 15px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 10px;
+    background: #2f2f44;
     color: white;
-    border-radius: 25px;
-    text-decoration: none;
-    transition: 0.3s;
+    cursor: pointer;
+    transition: 0.2s;
 }
 
-.btn:hover {
-    background: #ff00bf;
+/* Hover */
+button:hover {
+    background: #4c4cff;
+    transform: scale(1.05);
 }
 
-/* Responsive */
-@media(max-width: 768px) {
-    nav {
-        padding: 15px 20px;
-    }
+/* Special Buttons */
+.equal {
+    background: #00c853;
+}
 
-    section {
-        padding: 60px 20px;
-    }
+.equal:hover {
+    background: #00e676;
+}
 
-    .hero h1 {
-        font-size: 2rem;
-    }
+.zero {
+    grid-column: span 2;
 }
